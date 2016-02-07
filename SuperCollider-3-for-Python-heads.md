@@ -6,5 +6,17 @@ I return to this topic because i'm probably not going to get a chance again.
 
 ```supercollider
 f = { arg a, b; a + b; };
+f = { arg a=20, b; a + b; }; // set a default
 g = { |a, b| a + b; };
+g = { |a, b=30| a + b; };  // set a default
 ```
+
+to get a value from these functions:
+
+```supercollider
+f.value(20, 30);
+f.value(a:20, b:30);
+f.value(b:30, a:20);
+f.value(20, b:30);
+```
+If you mix keyword arguments with positional arguments, start with positionals.
