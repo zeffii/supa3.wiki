@@ -9,6 +9,16 @@ f = { arg a, b; a + b; };
 f = { arg a=20, b; a + b; }; // set a default
 g = { |a, b| a + b; };
 g = { |a, b=30| a + b; };  // set a default
+
+// some arbitrary function.
+longer_name = { 
+    arg hz, amplitude;
+    var m, n, p;
+    m = hz / amplitude;
+    n = amplitude / hz;
+    p = m * n;
+    m;
+}
 ```
 
 to get a value from these functions:
