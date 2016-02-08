@@ -5,12 +5,14 @@ I return to this topic because i'm probably not going to get a chance again.
 `f` and `g` below are named functions, and functions have an implicit return. For example the `f` function will produce a value from `;a + b`, because it's the last line in the function. The same goes for `|a + b`, because it's the only (and therefor last) produced value.
 
 ```supercollider
+// all lowercase letters are 'varred' by default in the global scope
 f = { arg a, b; a + b; };
 f = { arg a=20, b; a + b; }; // set a default
 g = { |a, b| a + b; };
 g = { |a, b=30| a + b; };  // set a default
 
 // some arbitrary function.
+var longer_name;  // notice it's not a single letter and thus needs to be varred.
 longer_name = { 
     arg hz, amplitude;
     var m, n, p;
