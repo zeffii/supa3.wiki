@@ -32,3 +32,10 @@ f.value(b:30, a:20);
 f.value(20, b:30);
 ```
 If you mix keyword arguments with positional arguments, start with positionals.
+
+-----
+
+Special keywords and language features:
+```supercollider
+[0, 0.5pi, pi, 1.5pi, 2pi]    // notice, no need to do 0.5 * pi, ==> 0.5pi is OK.
+```
