@@ -44,5 +44,5 @@ Special keywords and language features:
 
 Seem to be immutable..
 ```supercollider
-Array.fill(6, { arg i; i * spread + 20}); // [ 3, 6, 9, 12, 15, 18 ]
+Array.fill(6, { arg i; (i * 3)+3}); // [ 3, 6, 9, 12, 15, 18 ]
 ```
