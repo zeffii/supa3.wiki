@@ -23,9 +23,9 @@ x.free;
 // evaluate first
 (
 z = {
-    arg freq=400, amp=1;
+    arg freq=440, amp=1;
     var sig;
-    sig = SinOsc.ar(feq) * amp;
+    sig = SinOsc.ar(freq) * amp;
 }.play;
 )
 
