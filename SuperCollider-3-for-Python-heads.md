@@ -39,3 +39,10 @@ Special keywords and language features:
 ```supercollider
 [0, 0.5pi, pi, 1.5pi, 2pi]    // notice, no need to do 0.5 * pi, ==> 0.5pi is OK.
 ```
+
+###Arrays
+
+Seem to be immutable..
+```supercollider
+Array.fill(6, { arg i; i * spread + 20}); // [ 3, 6, 9, 12, 15, 18 ]
+```
