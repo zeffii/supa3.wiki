@@ -33,4 +33,5 @@ z = {
 z.set(\freq, 330);
 z.set(\amp, 0.125);
 z.set(\freq, 660,, \amp. 1);
+z.free;
 ```
