@@ -35,3 +35,22 @@ z.set(\amp, 0.125);
 z.set(\freq, 660,, \amp. 1);
 z.free;
 ```
+
+1.04
+
+```supercollider
+(
+x = {
+	arg spread=2, begin, amp, duration;
+	var sig, freqs;
+        // fill an array with this function
+	freqs = Array.fill(6, { arg i; i * spread + 20});
+	freqs = freqs*20;
+	sig = Saw.ar(freq:freqs, mul:0.1);
+}.play;
+)
+
+x.set(\spread, 6.6);
+
+x.free;
+```
